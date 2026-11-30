@@ -1,3 +1,10 @@
+wb-hwconf-manager (1.72.7) stable; urgency=medium
+
+  * WBE2-AO-10V-2: fix module not detected on WB6/WB7 with kernel 6.18:
+    the mcp4728 driver needs vdd-supply, add a fixed 5 V regulator for it
+
+ -- Ilya Titov <ilya.titov@wirenboard.com>  Mon, 30 Nov 2026 12:19:52 +0300
+
 wb-hwconf-manager (1.72.6) stable; urgency=medium
 
   * Switch the license to The WB License (MIT-WB): Wiren Board
