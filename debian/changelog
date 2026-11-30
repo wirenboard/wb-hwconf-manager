@@ -1,3 +1,10 @@
+wb-hwconf-manager (1.72.8) stable; urgency=medium
+
+  * Expose SPI (DIY): fix /dev/spidev not created on WB6/WB7 with kernel 6.18:
+    spidev doesn't bind to the "spidev" compatible anymore
+
+ -- Ilya Titov <ilya.titov@wirenboard.com>  Mon, 30 Nov 2026 13:36:28 +0300
+
 wb-hwconf-manager (1.72.7) stable; urgency=medium
 
   * WBE2-AO-10V-2: fix module not detected on WB6/WB7 with kernel 6.18:
