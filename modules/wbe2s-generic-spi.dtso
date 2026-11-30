@@ -22,7 +22,7 @@
 			pinctrl-0 = <SLOT_SPI_SPI_PINCTRL>;
 
 			spi@ {
-				compatible = "spidev";
+				compatible = "rohm,dh2228fv";
 				spi-max-frequency = <20000000>;
 				reg = <0>;
 			};
