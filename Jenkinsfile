@@ -3,4 +3,5 @@ buildDebArchAll defaultRunLintian: true,
                 defaultAngryPylint: true,
                 defaultRunCoverage: true,
                 defaultCoverageMin: "81",
-                defaultDoCoverallsReporting: true
+                defaultDoCoverallsReporting: true,
+                defaultPublishRelease: false
