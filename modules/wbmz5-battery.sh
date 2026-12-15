@@ -7,3 +7,8 @@ hook_module_init() {
 	axp20x_bat_ps_unbind
 	axp20x_bat_ps_bind
 }
+
+hook_module_deinit() {
+	axp20x_bat_ps_unbind
+	axp20x_bat_ps_bind
+}
