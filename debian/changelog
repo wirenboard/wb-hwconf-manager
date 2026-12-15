@@ -1,3 +1,10 @@
+wb-hwconf-manager (1.72.9) stable; urgency=medium
+
+  * WBMZ5 battery on WB8.4: apply the charge current and voltage from the
+    module settings, the PMIC kept the fallback values from the DTS
+
+ -- Ilya Titov <ilya.titov@wirenboard.com>  Tue, 15 Dec 2026 13:54:28 +0300
+
 wb-hwconf-manager (1.72.8) stable; urgency=medium
 
   * Expose SPI (DIY): fix /dev/spidev not created on WB6/WB7 with kernel 6.18:
