@@ -15,3 +15,12 @@
         io-gpios = <SLOT_GPIO(pin)>;\
         sort-order = <__cat(MOD_SLOT_NUM, index)>;\
     }
+
+#ifdef FROM_SHELL
+// Line offsets in the wbec-gpio chip, its base is known only at runtime
+#define SLOT_FOR_PIN(x) local WBEC_GPIO_##x=SLOT_GPIO_PIN(x);
+SLOT_FOR_PIN(TX)
+SLOT_FOR_PIN(RX)
+SLOT_FOR_PIN(RTS)
+#undef SLOT_FOR_PIN
+#endif

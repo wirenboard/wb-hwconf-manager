@@ -1,3 +1,12 @@
+wb-hwconf-manager (1.72.10) stable; urgency=medium
+
+  * WBE2R-R-ZIGBEE v.2: hold the slot RTS line low. Noise on the floating line
+    reset the module and sometimes left it in the bootloader, so Zigbee
+    stopped working. v.1 modules are told apart by the line level and left as
+    they were
+
+ -- Ilya Titov <ilya.titov@wirenboard.com>  Thu, 17 Dec 2026 13:34:27 +0300
+
 wb-hwconf-manager (1.72.9) stable; urgency=medium
 
   * WBMZ5 battery on WB8.4: apply the charge current and voltage from the

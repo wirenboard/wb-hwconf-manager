@@ -121,6 +121,27 @@ sysfs_gpio_set() {
 	echo "$2" > "${SYSFS_GPIO}/gpio${1}/value"
 }
 
+# Get GPIO state
+# Args
+# - GPIO number
+sysfs_gpio_get() {
+	cat "${SYSFS_GPIO}/gpio${1}/value"
+}
+
+# Print the GPIO number of a WBEC GPIO line (MOD1/MOD2 pins on WB8.5)
+# Args
+# - line offset in the wbec-gpio chip
+wbec_gpio_num() {
+	local chip
+	for chip in "${SYSFS_GPIO}"/gpiochip*; do
+		if [[ "$(cat "$chip/label")" == *wbec-gpio* ]]; then
+			echo $(( $(cat "$chip/base") + $1 ))
+			return 0
+		fi
+	done
+	return 1
+}
+
 
 # Stops given service, schedules deleting of MQTT messages with supplied topic pattern
 # and restart of the service
